@@ -1,0 +1,76 @@
+SONG
+1
+Lamhey
+Anubha Bajaj
+Lamhey (Single)
+258
+SONG
+2
+Baarishein
+Anuv Jain
+Baarishein (Single)
+240
+SONG
+3
+Roz Roz
+The Yellow Diary
+Roz Roz (Single)
+230
+SONG
+4
+Dil Mere
+The Local Train
+Aalas Ka Pedh
+280
+SONG
+5
+cold/mess
+Prateek Kuhad
+cold/mess
+221
+SONG
+6
+Kasoor
+Prateek Kuhad
+Kasoor (Single)
+232
+SONG
+7
+Husn
+Anuv Jain
+Husn (Single)
+255
+SONG
+8
+Awari
+Soch
+Ek Villain (OST)
+320
+SONG
+9
+Tu Hai Kahan
+AUR
+Tu Hai Kahan (Single)
+240
+PLAYLIST
+Trial
+1
+1
+PLAYLIST
+Chill Mix
+3
+4
+7
+4
+PLAYLIST
+Focus and Study
+1
+8
+QUEUE
+6
+2
+3
+7
+4
+7
+4
